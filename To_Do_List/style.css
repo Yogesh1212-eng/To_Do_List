@@ -1,0 +1,67 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    background-color: rgb(6, 40, 29);
+}
+
+.container{
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(234, 137, 10);
+    height:auto;
+    width: 25vw;
+    box-shadow: 4px 5px 6px white;
+
+}
+.header{
+    text-align: center;
+    padding: 10px;
+    font-size: 1.7em;
+    font-weight: 900;
+    border-bottom: 0.5px solid rgb(255, 255, 255);
+    margin-bottom: 20px;
+
+}
+
+.addTask{
+    display: flex;
+    justify-content: space-evenly;
+    
+
+}
+input{
+    padding: 7px;
+    border-radius: 5px;
+    font-size:1em;
+}
+
+button:hover{
+    border: 1px solid rgb(234, 235, 235);
+    box-shadow: 2px 2px 2px;
+}
+button{
+    background-color: rgb(73, 6, 6);
+    color: rgb(234, 228, 228);
+    padding: 4px;
+    border-radius: 5px;
+    font-size:0.7em;
+
+}
+ul{
+    list-style: none;
+    padding:15px;
+
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    border:1px solid white;
+    border-radius: 5px;
+    padding:8px;
+    margin:5px;
+    font-style: italic;
+    font-size: 1.2em;
+    font-weight: 600;
+}
